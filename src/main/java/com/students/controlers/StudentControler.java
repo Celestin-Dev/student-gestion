@@ -12,10 +12,10 @@ import org.springframework.web.bind.annotation.GetMapping;
 
 
 @RestController
-@RequestMapping(name = "students")
+@RequestMapping(path = "/students", produces = "application/json")
 public class StudentControler {
 
-  @GetMapping("lists")
+  @GetMapping("/students")
   public List<Student> getStudent() {
     Student student1 = new Student("John Doe", 20);
     Student student2 = new Student("Jane Smith", 22);
